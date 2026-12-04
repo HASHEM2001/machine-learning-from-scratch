@@ -78,3 +78,7 @@ This repository is part of my journey into Machine Learning and Data Science.
 New projects and implementations will be added as I continue learning.
 
 **Author:** Hashim Husseen
+
+# machine-learning-from-scratch
+
+A collection of Machine Learning algorithms implemented from scratch using Python
