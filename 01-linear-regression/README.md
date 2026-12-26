@@ -6,16 +6,16 @@ Linear regression implementations built from scratch with Python and NumPy (no s
 
 | File | Description |
 | --- | --- |
-| `linear_regression_gradient_descent.ipynb` | Univariate linear regression with gradient descent (population vs. profit) |
-| `Multivariable_Regression.ipynb` | Multivariable linear regression with gradient descent (house price features) |
-| `GD.py` | Small standalone gradient descent demo on synthetic data |
-| `data.txt` | Dataset for the univariate notebook (`population`, `profit`) |
-| `house_prices.csv` | Dataset for the multivariable notebook |
+| `notebooks/univariate_linear_regression.ipynb` | Univariate linear regression with gradient descent (population vs. profit) |
+| `notebooks/multivariable_linear_regression.ipynb` | Multivariable linear regression with gradient descent (house price features) |
+| `gd_demo.py` | Small standalone gradient descent demo on synthetic data |
+| `data/data.txt` | Dataset for the univariate notebook (`population`, `profit`) |
+| `data/house_prices.csv` | Dataset for the multivariable notebook |
 
 ## 1) Univariate Linear Regression (Notebook)
 
-**Notebook:** `linear_regression_gradient_descent.ipynb`  
-**Dataset:** `data.txt` (same folder)
+**Notebook:** `notebooks/univariate_linear_regression.ipynb`  
+**Dataset:** `data/data.txt`
 
 ### Concepts
 - Hypothesis: `h(x) = theta0 + theta1 * x`
@@ -34,14 +34,14 @@ Linear regression implementations built from scratch with Python and NumPy (no s
 ### Run
 ```bash
 pip install numpy pandas matplotlib jupyter
-jupyter notebook linear_regression_gradient_descent.ipynb
+jupyter notebook notebooks/univariate_linear_regression.ipynb
 ```
-Run all cells from inside the `01-linear-regression/` folder so `data.txt` resolves correctly.
+Run all cells from inside the `01-linear-regression/notebooks/` folder so `../data/data.txt` resolves correctly.
 
 ## 2) Multivariable Linear Regression (Notebook)
 
-**Notebook:** `Multivariable_Regression.ipynb`  
-**Dataset:** `house_prices.csv` (same folder)
+**Notebook:** `notebooks/multivariable_linear_regression.ipynb`  
+**Dataset:** `data/house_prices.csv`
 
 ### Concepts
 - Multivariable linear regression
@@ -52,17 +52,17 @@ Run all cells from inside the `01-linear-regression/` folder so `data.txt` resol
 ### Run
 ```bash
 pip install numpy pandas matplotlib jupyter
-jupyter notebook Multivariable_Regression.ipynb
+jupyter notebook notebooks/multivariable_linear_regression.ipynb
 ```
-Run all cells from inside the `01-linear-regression/` folder so `house_prices.csv` resolves correctly.
+Run all cells from inside the `01-linear-regression/notebooks/` folder so `../data/house_prices.csv` resolves correctly.
 
 ## 3) Gradient Descent Demo Script
 
-**Script:** `GD.py`
+**Script:** `gd_demo.py`
 
 A minimal standalone script that generates random linear data and fits it with gradient descent (prints loss/parameters per epoch).
 
 ```bash
 pip install numpy
-python GD.py
+python gd_demo.py
 ```

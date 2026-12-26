@@ -1,8 +1,8 @@
-#Gradiant descent for liner regression 
+# Gradient descent for linear regression
 # yhat = wx + b 
 # loss = (y-yhat)**2 / N 
 import numpy as np
-# Initialise some parameters
+# Initialize some parameters
 x=np.random.rand(10,1)
 y=5*x+np.random.rand()
 
@@ -14,11 +14,11 @@ b=0.0
 learning_rate=0.1
 dldw=0.0
 # Create gradient descent function
-def decent(x,y ,w ,b ,learning_rate):
+def descent(x,y ,w ,b ,learning_rate):
     dldw=0.0
     dldb=0.0
     N=x.shape[0]
-    # loss = (y-(wx+b)))**2
+    # loss = (y-(wx+b))**2
     for xi ,yi in zip(x,y):
         dldw += -2*xi*(yi-(w*xi+b))
         dldb += -2*(yi-(w*xi+b)) 
@@ -28,8 +28,8 @@ def decent(x,y ,w ,b ,learning_rate):
     return w,b     
 # Iteratively make updates
 for epoch in range (900):
-    w,b =decent(x,y,w,b,learning_rate)
+    w,b =descent(x,y,w,b,learning_rate)
     yhat=w*x+b
     loss= np.divide(np.sum((y-yhat)**2),x.shape[0])
 
-    print(f'{epoch} loss is {loss}, paramters w:{w}, b:{b}')
+    print(f'{epoch} loss is {loss}, parameters w:{w}, b:{b}')

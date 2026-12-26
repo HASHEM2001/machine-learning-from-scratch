@@ -20,7 +20,7 @@ The goal of this repository is to understand how Machine Learning algorithms wor
 Located in [`01-linear-regression/`](./01-linear-regression/). Includes:
 - Univariate linear regression notebook (`data.txt`)
 - Multivariable linear regression notebook (`house_prices.csv`)
-- A small standalone gradient descent script (`GD.py`)
+- A small standalone gradient descent script (`gd_demo.py`)
 
 **Concepts covered:**
 - Hypothesis function and linear model parameters
@@ -38,11 +38,13 @@ machine-learning-from-scratch/
 ├── README.md
 └── 01-linear-regression/
     ├── README.md
-    ├── GD.py
-    ├── data.txt
-    ├── linear_regression_gradient_descent.ipynb
-    ├── Multivariable_Regression.ipynb
-    └── house_prices.csv
+    ├── gd_demo.py
+    ├── data/
+    │   ├── data.txt
+    │   └── house_prices.csv
+    └── notebooks/
+        ├── univariate_linear_regression.ipynb
+        └── multivariable_linear_regression.ipynb
 ```
 
 ## Learning Objectives
